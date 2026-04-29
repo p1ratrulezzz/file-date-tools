@@ -1,0 +1,9 @@
+# Зависимости для скрипта set_file_dates.py
+# pip install -r set_file_dates_requirements.txt
+
+# Для работы с EXIF метаданными (рекомендуется)
+Pillow>=9.0.0
+
+# Только для Windows (для установки времени создания файла)
+pywin32; sys_platform == 'win32'
+

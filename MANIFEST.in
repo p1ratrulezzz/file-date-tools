@@ -1,0 +1,14 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include INSTALL.md
+include EXAMPLES.md
+include CONTRIBUTING.md
+include requirements.txt
+include pyproject.toml
+recursive-include docs *.md
+recursive-include tests *.py
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .DS_Store
+global-exclude *.log

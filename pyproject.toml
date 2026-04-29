@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "file-dates-tools"
+version = "1.0.0"
+description = "Restore file dates from Google Takeout JSON, EXIF metadata, and filenames"
+readme = "README.md"
+requires-python = ">=3.6"
+license = {text = "MIT"}
+authors = [
+    {name = "File Dates Tools Contributors"}
+]
+keywords = ["google-takeout", "exif", "metadata", "photos", "dates", "files", "backup", "restore"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.6",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11"," Topic :: Multimedia :: Graphics",
+    "Topic :: System :: Filesystems",
+    "Topic :: Utilities",
+]
+dependencies = []
+[project.optional-dependencies]
+exif = ["Pillow>=9.0.0"]
+windows = ["pywin32; sys_platform == 'win32'"]
+all = ["Pillow>=9.0.0", "pywin32; sys_platform == 'win32'"]
+[project.urls]
+Homepage = "https://github.com/yourusername/file-dates-tools"
+Documentation = "https://github.com/yourusername/file-dates-tools/blob/main/README.md"
+Repository = "https://github.com/yourusername/file-dates-tools"
+Issues = "https://github.com/yourusername/file-dates-tools/issues"
+[project.scripts]
+google-takeout-dates = "file_dates_tools.google_takeout_dates:main"
+set-file-dates = "file_dates_tools.set_file_dates:main"
+process-all-dates = "file_dates_tools.process_all_dates:main"
+test-exif = "file_dates_tools.test_exif:main"
+[tool.setuptools]
+package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["file_dates_tools*"]
+namespaces = false

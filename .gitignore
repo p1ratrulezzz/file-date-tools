@@ -66,3 +66,9 @@ test_suffixes/
 # User data
 Takeout/
 
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
